@@ -1,0 +1,35 @@
+Name: Ivan G
+Assignment: M6HW1
+
+AI Prompts:
+AI Prompts:
+
+1. How can I improve my previous adventure game by adding
+   more rooms and choices?
+
+2. How can I use a bool variable to keep track of whether
+   the player has picked up a key?
+
+3. How can I use if statements to check if the player
+   has the key before opening the locked gate?
+
+4. How can I add a winning ending when the player
+   successfully escapes the mansion?
+
+5. How can I use void functions to create different rooms
+   in my adventure game?
+
+6. How can I allow the player to move between rooms
+   using numbered choices?
+
+7. How can I use a while loop to keep the game running
+   until the player wins or quits?
+
+8. How can I display a message when the player enters
+   an invalid choice?
+
+9. How can I prevent the player from picking up the
+   same key more than once?
+
+10. How can I test my game to make sure the rooms,
+    hidden key, and locked gate work correctly?
